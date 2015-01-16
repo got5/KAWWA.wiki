@@ -19,3 +19,17 @@
 	* All classes suffixed by 'Test' are Selenium-based Unit tests. 
 * **src\test\resources\net\atos\kawwaportal\components\test**
 	* **pages** : The template for all Tapestry pages used for testing our components.
+
+# Maven Support
+
+## Install
+
+```
+mvn clean install //with tests
+mvn clean install -DskipTests //without tests
+```
+
+## JavaDoc Generation
+```
+mvn javadoc:javadoc
+```
